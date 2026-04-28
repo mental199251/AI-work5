@@ -1,0 +1,17 @@
+{
+  "raw_dir": "农业病虫害",
+  "total_records": 2011,
+  "train_records": 1609,
+  "test_records": 402,
+  "test_ratio": 0.2,
+  "seed": 42,
+  "instruction_format": "alpaca",
+  "fields": {
+    "name": "病虫害名称",
+    "symptom": "症状描述",
+    "control": "防治方案",
+    "crop": "作物",
+    "category": "病害/虫害"
+  },
+  "skipped_files": []
+}

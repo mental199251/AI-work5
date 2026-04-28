@@ -1,0 +1,12 @@
+{
+  "agri_pest_disease": {
+    "file_name": "/Users/curry/Documents/New project/data/processed/instruction_train.jsonl",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output",
+      "system": "system"
+    }
+  }
+}

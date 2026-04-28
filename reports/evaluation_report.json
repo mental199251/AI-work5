@@ -1,0 +1,7 @@
+{
+  "total": 402,
+  "accuracy": 0.9701492537313433,
+  "topk_accuracy": 0.9875621890547264,
+  "avg_latency_ms": 23.606322957978893,
+  "mistake_count": 5
+}
